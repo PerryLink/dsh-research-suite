@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "科研套件",
+    "description": "一条命令装齐 12 个科研插件，并挂载 research_doctor：只读检查 REP 根目录、已挂载服务、日志与最新封印记录。"
+  }
+}
