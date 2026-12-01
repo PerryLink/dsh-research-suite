@@ -11,7 +11,7 @@
 
 *Instala los doce plugins de evidencias, verificación, revisión sistemática e informes como una única capa bundle — el paquete es `dsh-research-suite-plugin` — y monta `research_doctor`: una comprobación de solo lectura de la raíz REP, los servicios montados, cada journal y el último registro sellado.*
 
-[English](README.md) · [简体中文](README-zh.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
+[English](README.md) · [简体中文](README.zh.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24.9-brightgreen.svg)]()

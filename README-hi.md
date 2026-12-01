@@ -11,7 +11,7 @@
 
 *बारह एविडेंस, सत्यापन, व्यवस्थित समीक्षा और रिपोर्ट प्लगइन को एक ही bundle परत के रूप में इंस्टॉल करता है — पैकेज `dsh-research-suite-plugin` है — और `research_doctor` माउंट करता है: REP रूट, माउंट की गई सेवाओं, हर journal और नवीनतम सीलबद्ध रिकॉर्ड की केवल-पढ़ने वाली जाँच।*
 
-[English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md)
+[English](README.md) · [简体中文](README.zh.md) · [Español](README-es.md) · [Português](README-pt.md)
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24.9-brightgreen.svg)]()
