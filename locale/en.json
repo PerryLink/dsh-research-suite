@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Research Suite",
+    "description": "One-command bundle for the twelve research plugins, plus research_doctor: a read-only check of the REP root, the mounted services, the journals and the latest sealed record."
+  }
+}
