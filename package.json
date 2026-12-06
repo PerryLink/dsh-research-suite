@@ -65,16 +65,16 @@
   "dependencies": {
     "@perrylink/dsh-claim-check": "0.1.2",
     "@perrylink/dsh-research-core": "0.1.1",
-    "dsh-cite-verify": "0.2.0",
-    "dsh-doc-anchor": "0.2.0",
-    "dsh-library": "0.3.0",
-    "dsh-manuscript-check": "0.1.2",
-    "dsh-meta-analysis": "0.1.2",
-    "dsh-repro-audit": "0.1.3",
-    "dsh-research-report": "0.4.0",
-    "dsh-retraction-watch": "0.1.1",
-    "dsh-sr-ledger": "0.2.0",
-    "dsh-statcheck": "0.1.1"
+    "dsh-cite-verify": "^0.2.5",
+    "dsh-doc-anchor": "^0.2.9",
+    "dsh-library": "^0.3.4",
+    "dsh-manuscript-check": "^0.1.5",
+    "dsh-meta-analysis": "^0.1.5",
+    "dsh-repro-audit": "^0.1.6",
+    "dsh-research-report": "^0.4.6",
+    "dsh-retraction-watch": "^0.1.4",
+    "dsh-sr-ledger": "^0.2.3",
+    "dsh-statcheck": "^0.1.4"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "4.2.0-alpha.3",
