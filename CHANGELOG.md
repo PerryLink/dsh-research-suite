@@ -14,7 +14,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
-- `@perrylink/dsh-research-suite`: one bundle layer for `dsh-research-core`,
+- `dsh-research-suite-plugin`: one bundle layer for `dsh-research-core`,
   `dsh-doc-anchor`, `dsh-cite-verify`, `dsh-claim-check`, `dsh-statcheck`,
   `dsh-retraction-watch`, `dsh-repro-audit`, `dsh-sr-ledger`,
   `dsh-meta-analysis`, `dsh-manuscript-check`, `dsh-research-report` and
