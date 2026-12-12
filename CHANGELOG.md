@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.1.10] - 2026-12-12
+
+- Compatibility: the bundle patch now mounts the current package name `@perrylink/dsh-research-suite`; the old `dsh-research-suite-plugin` specifier stopped resolving after the rename (found by a real profile activation smoke).
+
+
 ## [0.1.9] - 2026-12-12
 
 - Release line advances 0.1.2 -> 0.1.9: the repository already carries git tags v0.1.0-v0.1.8 for the earlier dsh-research-suite-plugin identity, so reusing v0.1.2 would collide with an existing tag. This compatibility release moves past the historical tag set without moving or deleting any tag.
