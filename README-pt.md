@@ -69,7 +69,7 @@ Um perfil saudável relata `research_doctor: ok`, ambos os serviços em `on` e o
 
 | | |
 |---|---|
-| DeepSeek Harness | `dsh-v0.3.0-alpha.1` (verificado nesta máquina) — peer line `>=0.2.1-0 <0.3.0 \|\| >=0.2.2-0 <0.3.0 \|\| >=0.2.3-0 <0.3.0-0` |
+| DeepSeek Harness | `dsh-v0.3.0-alpha.1` (verificado nesta máquina 2026-12-12) — peer line `>=0.2.1-0 <0.3.0 \|\| >=0.2.2-0 <0.3.0 \|\| >=0.2.3-0 <0.3.0-0` |
 | Node | `^22.19.0 \|\| >=24.9.0` (testado em `24.22.1`), somente ESM |
 | Peers | `@deepseek-ai/cordis ^4.0.5-alpha.1`, `@deepseek-ai/dsh-tools`, `@deepseek-ai/schemastery ^3.18.5-alpha.1` |
 | Dependências de execução | os doze plugins de pesquisa (fixados) |
