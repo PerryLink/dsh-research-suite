@@ -69,7 +69,7 @@ Es de **solo lectura**. Nunca repara, borra, edita ni crea un registro. Un journ
 
 | | |
 |---|---|
-| DeepSeek Harness | `dsh-v0.2.3-alpha.1` (verificado en esta máquina) — peer line `>=0.2.1-0 <0.3.0 \|\| >=0.2.2-0 <0.3.0` |
+| DeepSeek Harness | `dsh-v0.3.0-alpha.1` (verificado en esta máquina) — peer line `>=0.2.1-0 <0.3.0 \|\| >=0.2.2-0 <0.3.0 \|\| >=0.2.3-0 <0.3.0-0` |
 | Node | `^22.19.0 \|\| >=24.9.0` (probado en `24.22.1`), solo ESM |
 | Peers | `@deepseek-ai/cordis ^4.0.5-alpha.1`, `@deepseek-ai/dsh-tools`, `@deepseek-ai/schemastery ^3.18.5-alpha.1` |
 | Dependencias de ejecución | los doce plugins de investigación (fijados) |

@@ -1,6 +1,6 @@
 {
   "name": "@perrylink/dsh-research-suite",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "One-command research suite for DeepSeek Harness: installs the core evidence, verification, systematic-review and report plugins as one bundle layer, and adds a research_doctor health check for the REP store.",
   "author": "PerryLink contributors",
   "license": "Apache-2.0",
@@ -77,9 +77,9 @@
     "dsh-statcheck": "^0.1.4"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.2.0-alpha.3",
-    "@deepseek-ai/dsh-tools": "0.2.3-alpha.4",
-    "@deepseek-ai/schemastery": "3.20.0-alpha.3",
+    "@deepseek-ai/cordis": "4.2.0-alpha.4",
+    "@deepseek-ai/dsh-tools": "0.3.0-alpha.1",
+    "@deepseek-ai/schemastery": "3.20.0-alpha.4",
     "@types/node": "^24.13.3",
     "typescript": "^5.9.0",
     "vitest": "^3.2.4"
