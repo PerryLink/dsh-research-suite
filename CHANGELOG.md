@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-12
+
+- Release line advances 0.1.2 -> 0.1.9: the repository already carries git tags v0.1.0-v0.1.8 for the earlier dsh-research-suite-plugin identity, so reusing v0.1.2 would collide with an existing tag. This compatibility release moves past the historical tag set without moving or deleting any tag.
+
+
 ## [0.1.2] - 2026-12-12
 
 - Compatibility: verify against DeepSeek Harness 0.3.0-alpha.1 and refresh the five-language README verification stamps; declared ranges are aligned to 0.3.0-alpha.1 (engines.dsh/peers only gain >=0.3.0-0 <0.4.0-0 where the previous range did not already admit it).
